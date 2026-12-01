@@ -102,7 +102,8 @@ architecture Behavioral of life_core is
             if dn(l)  = '1' then n := n + 1; end if;
             if dn(c)  = '1' then n := n + 1; end if;
             if dn(d)  = '1' then n := n + 1; end if;
-            if n = 3 or (n = 2 and cur(c) = '1') then
+            -- HighLife B36/S23: nace con 3 o 6 vecinas, sobrevive con 2 o 3
+            if n = 3 or (n = 2 and cur(c) = '1') or (n = 6 and cur(c) = '0') then
                 r(c) := '1';
             else
                 r(c) := '0';
