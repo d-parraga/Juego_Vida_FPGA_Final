@@ -16,8 +16,9 @@ use IEEE.NUMERIC_STD.ALL;
 
 entity life_core is
     generic (
-        COLS : positive := 80;
-        ROWS : positive := 60
+    --   Tablero de 160 x 120 .
+        COLS : positive := 160;
+        ROWS : positive := 120
     );
     port (
         clk         : in  std_logic;

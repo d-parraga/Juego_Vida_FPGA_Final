@@ -213,8 +213,9 @@ begin
     ------------------------------------------------------------------------
     -- Tablero
     ------------------------------------------------------------------------
-    rd_row <= vcount / 8 when vcount < V_VISIBLE else 0;
-
+    --Cambio n2
+    rd_row <= vcount / 4 when vcount < V_VISIBLE else 0;
+    
     core : entity work.life_core
         generic map (COLS => COLS, ROWS => ROWS)
         port map (
@@ -253,9 +254,9 @@ begin
             de2 <= de1;
             hs2 <= hs1;
             vs2 <= vs1;
-            if x1(2 downto 0) = "111" or y1(2 downto 0) = "111" then
+            if x1(1 downto 0) = "11" or y1(1 downto 0) = "11" then
                 rgb <= COLOR_GRID;
-            elsif row_data(to_integer(x1(9 downto 3)) mod COLS) = '1' then
+            elsif row_data(to_integer(x1(9 downto 2)) mod COLS) = '1' then
                 rgb <= COLOR_ALIVE;
             else
                 rgb <= COLOR_DEAD;
