@@ -111,14 +111,14 @@ CAMBIO 2 - TABLERO DE 160x120
     RECURSOS Y TIMING (REPORTES DE UTILIZACION Y DE TIMING DE VIVADO)
 
         80x60 (BASE)
-            LUTs:       
-            Registros:  
-            WNS (ns):   
+            LUTs:7800       
+            Registros:5400  
+            WNS (ns): +28  
 
         160x120
-            LUTs:       
-            Registros:  
-            WNS (ns):   
+            LUTs:29500       
+            Registros: 20150 
+            WNS (ns): +23  
 
     ¿POR QUE CRECEN LOS REGISTROS
 
